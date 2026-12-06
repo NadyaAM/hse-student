@@ -9,8 +9,12 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="assets/arrow.svg" type="image/svg+xml">
   <style>
-    /* На обложке важна правая часть кадра с рабочим столом. */
-    .hero-photo img { object-position: 64% center; }
+    /* Локальные настройки обложки главной страницы. */
+    #title { max-width: 13ch; }
+    .hero-photo picture { display: block; }
+    @media (min-width: 741px) {
+      .hero-copy { padding-right: .4rem; }
+    }
   </style>
 </head>
 <body>
@@ -42,7 +46,7 @@
           <p>Дневник математика с гуманитарной душой. Учусь на инженера в Вышке, учу русскому языку, провожу часы на репетициях с микрофоном в руках и ловлю разные грани этой прекрасной жизни.</p>
           <a class="button primary" href="life.html">Заглянуть в мою неделю <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="hero-photo">
+        <figure class="hero-photo" style="--photo-position: 64% center">
           <picture>
             <source srcset="assets/library.webp" type="image/webp">
             <img src="assets/library.jpg" alt="Ноутбук и тетрадь на столе в университетском читальном зале" width="1200" height="800">
@@ -59,7 +63,7 @@
             <h3>На парах</h3>
             <p>Вышка пришла в мою жизнь ещё в 10-м классе, когда я поступила в Лицей при <abbr title="Высшая школа экономики">ВШЭ</abbr>. За эти годы университет научил меня навыку работы в режиме многозадачности, умению закрывать невозможное число дедлайнов и пониманию того, что учёбу можно и нужно совмещать с другими активностями, ведь именно они помогают расти личностно.</p>
           </article>
-          <article class="card">
+          <article class="card" style="--card-rule: #3b6a82">
             <h3>Проекты</h3>
             <p>За время учёбы я успела поучаствовать в двух больших проектах: первый был связан с разработкой системы обработки спутниковых снимков для космической лаборатории НИУ ВШЭ, а второй — с разработкой системы создания и продвижения программ <abbr title="Дополнительное профессиональное образование">ДПО</abbr> (на примере программ МИЭМ НИУ ВШЭ).</p>
           </article>
