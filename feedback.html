@@ -105,8 +105,45 @@
           <summary>Пример сообщения</summary>
           <p>«Добавь, пожалуйста, запись о том, как вы распределяете задачи в общем проекте».</p>
         </details>
+        <p class="form-chat-link"><a href="#chat-heading">Перейти в чат с автором</a></p>
       </aside>
     </div>
+
+    <section class="wrap chat-section" aria-labelledby="chat-heading">
+      <h2 id="chat-heading">Чат с автором</h2>
+      <div class="card chat-panel">
+        <p id="chat-privacy" class="muted">Это учебный чат с автоматическими ответами. Переписка и записи остаются в этой вкладке.</p>
+        <div class="chat-log" id="chat-log" role="log" aria-label="Сообщения чата"
+             aria-live="polite" aria-relevant="additions" tabindex="0">
+          <article class="chat-bubble">
+            <strong>Автор · автоответ</strong>
+            <p>Привет! Спроси меня про пары, проекты, преподавание, вокал или корпус МИЭМ.</p>
+          </article>
+        </div>
+        <form id="chat-form" aria-describedby="chat-privacy">
+          <fieldset id="chat-controls" disabled>
+            <legend>Новое сообщение</legend>
+            <div class="field">
+              <label for="chat-message">Сообщение или подпись к записи</label>
+              <textarea rows="2" maxlength="500" id="chat-message" placeholder="Например: Где проходят пары?"></textarea>
+            </div>
+            <div class="chat-draft" id="chat-draft" hidden>
+              <strong>Голосовая запись готова</strong>
+              <audio id="chat-playback" controls aria-label="Прослушать запись перед отправкой"></audio>
+              <button type="button" class="button secondary" id="chat-discard">Удалить запись</button>
+            </div>
+            <div class="form-actions chat-actions">
+              <button type="submit" class="button primary" id="chat-send">Отправить</button>
+              <button type="button" class="button secondary" id="chat-record">Записать голосовое</button>
+              <button type="button" class="button secondary" id="chat-stop" hidden>Остановить запись</button>
+            </div>
+          </fieldset>
+          <p id="chat-help" class="muted">Запись длится до минуты и требует доступа к микрофону. Чат ищет ключевые слова в тексте или подписи к записи.</p>
+          <p id="chat-status" role="status"></p>
+          <noscript><p>Чтобы воспользоваться чатом, включите JavaScript.</p></noscript>
+        </form>
+      </div>
+    </section>
 
     <dialog id="preview" aria-labelledby="preview-title">
       <h2 id="preview-title">Предпросмотр сообщения</h2>

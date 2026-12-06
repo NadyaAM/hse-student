@@ -5,7 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Расписание учебной недели студентки Вышки с 7 по 13 декабря 2026 года.">
   <title>Студенческая жизнь — Я — студент ВШЭ</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+  <script src="site.js" defer></script>
   <link rel="icon" href="assets/arrow.svg" type="image/svg+xml">
 </head>
 <body>
@@ -211,6 +216,19 @@
               <tr><th scope="row" colspan="3">Всего за неделю</th><td><data value="20">20 занятий</data></td></tr>
             </tfoot>
           </table>
+        </div>
+      </section>
+
+      <section class="campus-section" aria-labelledby="campus-heading">
+        <h2 id="campus-heading">Корпус МИЭМ на карте</h2>
+        <div class="card campus-card">
+          <div class="campus-toolbar">
+            <p><strong>МИЭМ НИУ ВШЭ</strong><br>Москва, Таллинская улица, 34</p>
+            <button type="button" class="button secondary" id="campus-reset" hidden>Показать корпус</button>
+          </div>
+          <div id="campus-map" role="region" aria-label="Интерактивная карта корпуса МИЭМ" hidden></div>
+          <p id="campus-map-status" class="muted" role="status">Для интерактивной карты нужны JavaScript и интернет.</p>
+          <p><a href="https://www.openstreetmap.org/?mlat=55.80333&amp;mlon=37.40980#map=17/55.80333/37.40980">Открыть в OpenStreetMap</a></p>
         </div>
       </section>
     </div>

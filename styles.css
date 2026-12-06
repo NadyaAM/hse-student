@@ -393,3 +393,85 @@ dialog form { margin-top: 1rem; }
   .schedule-table { min-width: 0; }
   .schedule-table tr { break-inside: avoid; }
 }
+
+/* Карта корпуса */
+.campus-section { margin-top: 2.75rem; }
+.campus-card { display: grid; gap: .85rem; }
+.campus-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .7rem;
+}
+#campus-map {
+  position: relative;
+  z-index: 0;
+  height: clamp(18rem, 42vw, 29rem);
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: #e8eef2;
+}
+.campus-marker {
+  border: 3px solid white;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 0 2px var(--navy);
+}
+
+/* Чат и локальная запись звука */
+.form-chat-link { margin-top: .9rem; }
+.chat-section { padding-bottom: 3.75rem; }
+.chat-panel { max-width: 48rem; }
+.chat-panel [hidden], .campus-card [hidden] { display: none; }
+.chat-log {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .8rem;
+  min-height: 12rem;
+  max-height: 22rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin-top: 1rem;
+  padding: .8rem;
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  background: #f1f3f5;
+}
+.chat-bubble {
+  max-width: min(85%, 34rem);
+  min-width: 0;
+  padding: .55rem .8rem;
+  border: 1px solid #d5dfe6;
+  border-radius: .7rem;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.chat-bubble strong { font-size: .86rem; color: var(--blue); }
+.chat-bubble p { white-space: pre-wrap; }
+.chat-bubble.is-own {
+  align-self: flex-end;
+  background: #fff3d4;
+  border-color: #e6d3a6;
+}
+.chat-bubble audio, .chat-draft audio { display: block; width: min(16rem, 100%); margin-top: .4rem; }
+.chat-bubble:has(audio) { width: min(85%, 18rem); }
+.chat-actions { margin-top: .8rem; }
+#chat-message { min-height: 4.7rem; }
+#chat-form fieldset { margin-bottom: .6rem; }
+#chat-status { min-height: 1.6em; color: var(--blue); }
+.chat-draft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .35rem;
+  margin-top: .75rem;
+  padding: .65rem;
+  border: 1px dashed #9faab5;
+  border-radius: .5rem;
+}
+@media (max-width: 540px) {
+  .chat-bubble { max-width: 95%; }
+  .chat-actions { gap: .5rem; }
+}
