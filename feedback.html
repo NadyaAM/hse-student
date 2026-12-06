@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма обратной связи для студенческого сайта.">
+  <title>Обратная связь — Я — студент ВШЭ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/arrow.svg" type="image/svg+xml">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html">
+        <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+          <rect width="38" height="38" rx="10" fill="currentColor"/>
+          <path d="M11 12h16m-16 7h16m-16 7h9" stroke="#142842" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        Дневник студента
+      </a>
+      <nav aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="feedback.html" aria-current="page">Обратная связь</a></li>
+          <li><a href="life.html">Студенческая жизнь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-intro">
+      <div class="wrap">
+        <h1>Обратная связь</h1>
+        <p>Расскажите, что добавить в студенческий дневник или что можно улучшить на сайте.</p>
+      </div>
+    </section>
+    <div class="wrap page-content form-layout">
+      <form class="card" id="feedback-form" aria-labelledby="form-title">
+        <h2 id="form-title">Ваше сообщение</h2>
+        <p class="muted">Поля со звёздочкой обязательны.</p>
+        <fieldset aria-describedby="demo-note" disabled>
+          <legend>Контактные данные</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Имя *</label>
+              <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+            </div>
+            <div class="field">
+              <label for="email">Электронная почта *</label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset disabled>
+          <legend>О чём вы хотите написать</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="topic">Тема *</label>
+              <select id="topic" name="topic" required>
+                <option value="">Выберите тему</option>
+                <optgroup label="Студенческая жизнь">
+                  <option>Учёба</option>
+                  <option>Внеучебные проекты</option>
+                </optgroup>
+                <optgroup label="Об этом сайте">
+                  <option>Идея для новой записи</option>
+                  <option>Ошибка на странице</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Сообщение *</label>
+            <textarea id="message" name="message" rows="6" minlength="10" maxlength="500" required aria-describedby="count"></textarea>
+            <output id="count" for="message">0 из 500 символов</output>
+          </div>
+        </fieldset>
+
+        <fieldset disabled>
+          <legend>Дополнительно</legend>
+          <p class="form-label" id="role-label">Вы читаете сайт как</p>
+          <div role="group" aria-labelledby="role-label" class="options">
+            <label><input type="radio" name="role" value="Студент"> Студент</label>
+            <label><input type="radio" name="role" value="Абитуриент"> Абитуриент</label>
+            <label><input type="radio" name="role" value="Гость" checked> Гость</label>
+          </div>
+          <label class="field range" for="rating">Оценка сайта <output id="rating-value" for="rating">4</output></label>
+          <input id="rating" name="rating" type="range" min="1" max="5" value="4">
+        </fieldset>
+        <div class="form-actions">
+          <button class="button primary" id="preview-button" type="submit" disabled>Предпросмотр</button>
+          <button class="button secondary" id="reset-button" type="reset" disabled>Очистить</button>
+        </div>
+        <noscript><p>Для предпросмотра формы включите JavaScript.</p></noscript>
+      </form>
+
+      <aside class="card tinted" aria-labelledby="how-title">
+        <h2 id="how-title">Как работает форма</h2>
+        <p id="demo-note">Это учебная форма. При нажатии на «Предпросмотр» введённые данные отображаются только в текущем окне браузера.</p>
+        <details>
+          <summary>Пример сообщения</summary>
+          <p>«Добавь, пожалуйста, запись о том, как вы распределяете задачи в общем проекте».</p>
+        </details>
+      </aside>
+    </div>
+
+    <dialog id="preview" aria-labelledby="preview-title">
+      <h2 id="preview-title">Предпросмотр сообщения</h2>
+      <dl id="preview-data"></dl>
+      <p class="muted">Сообщение осталось в окне браузера.</p>
+      <form method="dialog">
+        <button class="button primary" type="submit">Вернуться к форме</button>
+      </form>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 · Дневник студента ВШЭ</p>
+      <address>Москва, НИУ ВШЭ<br><a href="index.html">Вернуться на главную</a></address>
+    </div>
+  </footer>
+</body>
+</html>

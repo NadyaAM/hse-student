@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Студенческий сайт об учёбе и жизни в Вышке.">
+  <base href="./">
+  <title>Я — студент ВШЭ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/arrow.svg" type="image/svg+xml">
+  <style>
+    /* На обложке важна правая часть кадра с рабочим столом. */
+    .hero-photo img { object-position: 64% center; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="index.html#content">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html">
+        <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+          <rect width="38" height="38" rx="10" fill="currentColor"/>
+          <path d="M11 12h16m-16 7h16m-16 7h9" stroke="#142842" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        Дневник студента
+      </a>
+      <nav aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="feedback.html">Обратная связь</a></li>
+          <li><a href="life.html">Студенческая жизнь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="title">Я — студент <span>ВШЭ</span></h1>
+          <p>Дневник математика с гуманитарной душой. Учусь на инженера в Вышке, учу русскому языку, провожу часы на репетициях с микрофоном в руках и ловлю разные грани этой прекрасной жизни.</p>
+          <a class="button primary" href="life.html">Заглянуть в мою неделю <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="hero-photo">
+          <picture>
+            <source srcset="assets/library.webp" type="image/webp">
+            <img src="assets/library.jpg" alt="Ноутбук и тетрадь на столе в университетском читальном зале" width="1200" height="800">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap page-content">
+      <section aria-labelledby="study">
+        <h2 id="study">Как я учусь в Вышке</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>На парах</h3>
+            <p>Вышка пришла в мою жизнь ещё в 10-м классе, когда я поступила в Лицей при <abbr title="Высшая школа экономики">ВШЭ</abbr>. За эти годы университет научил меня навыку работы в режиме многозадачности, умению закрывать невозможное число дедлайнов и пониманию того, что учёбу можно и нужно совмещать с другими активностями, ведь именно они помогают расти личностно.</p>
+          </article>
+          <article class="card">
+            <h3>Проекты</h3>
+            <p>За время учёбы я успела поучаствовать в двух больших проектах: первый был связан с разработкой системы обработки спутниковых снимков для космической лаборатории НИУ ВШЭ, а второй — с разработкой системы создания и продвижения программ <abbr title="Дополнительное профессиональное образование">ДПО</abbr> (на примере программ МИЭМ НИУ ВШЭ).</p>
+          </article>
+          <article class="card">
+            <h3>Между занятиями</h3>
+            <p>Время между занятиями я посвящаю работе в сфере образования, поскольку с детства мечтаю стать преподавателем. Также профессионально занимаюсь вокалом, потому при любой возможности лечу на репетиции или записываюсь на студии.</p>
+          </article>
+        </div>
+      </section>
+
+      <hr>
+
+      <aside class="card tinted" aria-labelledby="links-title">
+        <h2 id="links-title">Под рукой</h2>
+        <ul class="link-list">
+          <li><a href="https://www.hse.ru/">Сайт НИУ ВШЭ</a></li>
+          <li><a href="life.html#schedule">Расписание моей учебной недели</a></li>
+          <li><a href="feedback.html">Написать мне о сайте</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="wrap footer-row">
+      <p>© 2026 · Дневник студента ВШЭ</p>
+      <address>Москва, НИУ ВШЭ<br><a href="feedback.html">Связаться с автором</a></address>
+    </div>
+  </footer>
+</body>
+</html>
